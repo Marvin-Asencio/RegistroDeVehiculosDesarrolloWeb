@@ -1,0 +1,40 @@
+@font-face {
+    font-family: "PoppinsLight";
+    src: url(./Poppins/Poppins-Light.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: "PoppinsMedium";
+    src: url(./Poppins/Poppins-Medium.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: "RobotoExtraBold";
+    src: url(Roboto/static/Roboto-ExtraBold.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: "RobotoBold";
+    src: url(Roboto/static/Roboto-Bold.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: "MediumItalic";
+    src: url(Roboto/static/Roboto-MediumItalic.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: "RobotoLight";
+    src: url(Roboto/static/Roboto-Light.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: "RobotoExtraBold";
+    src: url(./Roboto/static/Roboto-ExtraBold.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: "RobotoMedium";
+    src: url(./Roboto/static/Roboto-Medium.ttf) format("truetype");
+}
+

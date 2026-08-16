@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Registro de Vehículos</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="fonts.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="main-header">
+        <div class="brand-container">
+            <div class="brand-info">
+                <h1>Registro de Vehículos</h1>
+            </div>
+        </div>
+
+        <nav class="main-nav">
+            <a href="#">Inicio</a>
+            <a href="#">Servicios</a>
+            <a href="#">Contacto</a>
+        </nav>
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <section class="welcome-section">
+            <p>NUEVO INGRESO</p>
+            <h2>Registrar Vehículos</h2>
+        </section>
+
+
+        <!-- FORMULARIO -->
+        <form class="main-form" id="contactForm">
+            <!-- CAMPO OCULTO PARA CONTROLAR LA EDICIÓN -->
+            <input type="hidden" id="editIndex" value="">
+
+            <h2>FORMULARIO DE REGISTRO</h2>
+
+            <div class="input-form">
+                <label for="placa">Placa:</label>
+                <input id="placa" type="text" required placeholder="Escribe la placa...">
+            </div>
+
+            <div class="input-form">
+                <label for="marca">Marca:</label>
+                <input id="marca" type="text" required placeholder="Escribe la marca...">
+            </div>
+
+            <div class="input-form">
+                <label for="year">Año:</label>
+                <input id="year" type="text" required placeholder="Escribe el año...">
+            </div>
+
+            <div class="input-form">
+                <label for="modelo">Modelo:</label>
+                <input id="modelo" type="text" required placeholder="Escribe el modelo...">
+            </div>
+
+            <div class="input-form">
+                <label for="color">Color:</label>
+                <input id="color" type="text" required placeholder="Escribe el color...">
+            </div>
+
+            <div class="input-form">
+                <label for="propietario">Propietario de Vehiculo:</label>
+                <input id="propietario" type="text" required placeholder="Escribe tu nombre...">
+            </div>
+
+            <div class="submit-input">
+                <input type="submit" id="btnSubmit" value="REGISTRAR VEHICULO">
+                <button type="button" id="btnCancelar" style="display: none;">CANCELAR</button>
+            </div>
+        </form>
+
+
+        <!-- SECCIÓN DE BÚSQUEDA Y TABLA DE REGISTROS -->
+        <section class="table-section">
+            <h2>VEHÍCULOS REGISTRADOS</h2>
+
+            <div class="search-container">
+                <input type="text" id="inputBuscar" placeholder="Buscar por placa, marca o propietario...">
+            </div>
+
+            <div class="table-container">
+                <table class="main-table">
+                    <thead>
+                        <tr>
+                            <th>Placa</th>
+                            <th>Marca</th>
+                            <th>Año</th>
+                            <th>Modelo</th>
+                            <th>Color</th>
+                            <th>Propietario</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaVehiculosBody">
+                        
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="main-footer">
+        <div class="footer-info">
+            <h3>REGISTRO DE VEHICULOS</h3>
+        </div>
+
+        <div class="footer-contact">
+            <p>Email: contacto@registrodevehiculos.com</p>
+            <p>Teléfono: +502 3445-1234</p>
+        </div>
+
+        <div class="footer-copy">
+            <p>© 2026 Registro de Vehículos. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

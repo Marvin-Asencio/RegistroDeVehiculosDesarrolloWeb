@@ -1,0 +1,308 @@
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #202020;
+}
+
+
+/* ENCABEZADO */
+
+.main-header {
+    background: #5e5b52;
+    border-bottom: 12px solid #ffd500;
+    padding: 20px 40px;
+}
+
+
+/* MARCA */
+
+.brand-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+}
+
+.brand-info h1 {
+    margin: 0;
+    font-family: RobotoBold;
+    font-size: 42px;
+    color: #ffd500;
+}
+
+
+/* NAVEGACIÓN */
+
+.main-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    margin-top: 20px;
+}
+
+.main-nav a {
+    padding: 8px 15px;
+    font-family: PoppinsMedium;
+    font-size: 15px;
+    color: #ffd500;
+    text-decoration: none;
+    border: 2px solid #ffd500;
+    border-radius: 6px;
+}
+
+
+/* CONTENIDO */
+
+.welcome-section {
+    max-width: 700px;
+    margin: 40px auto 30px;
+    padding: 20px;
+    text-align: center;
+}
+
+.welcome-section h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-family: RobotoBold;
+    font-size: 30px;
+    color: #ffd500;
+}
+
+.welcome-section p {
+    margin: 0;
+    margin-bottom: 0;
+    font-family: PoppinsLight;
+    font-size: 16px;
+    color: #ffd500;
+}
+
+
+/* FORMULARIO */
+
+.main-form {
+    max-width: 500px;
+    margin: 0 auto 50px;
+    padding: 25px 10px;
+    background-color: #5e5b52;
+    border: 10px solid #ffd500;
+    border-radius: 6px;
+}
+
+.main-form h2 {
+    margin-top: 5px;
+    margin-bottom: 20px;
+    font-family: PoppinsMedium;
+    font-size: 24px;
+    text-align: center;
+    color: #ffd500;
+}
+
+
+/* CAMPOS */
+
+.input-form {
+    padding: 8px 20px;
+}
+
+.input-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-family: PoppinsMedium;
+    color: #ffd500;
+}
+
+.input-form input,
+.input-form select,
+.input-form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    background-color: #d6d6d6;
+    border: 2px solid #ffd500;
+    border-radius: 5px;
+    font-family: PoppinsMedium;
+    color: #202020;
+}
+
+.input-form textarea {
+    resize: none;
+    min-height: 120px;
+}
+
+
+/* BOTÓN */
+
+.submit-input {
+    padding: 15px 20px 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+.submit-input input, .submit-input button {
+    display: block;
+    width: 200px;
+    padding: 10px;
+    background-color: #202020;
+    border: none;
+    border-radius: 6px;
+    font-family: RobotoBold;
+    font-size: 16px;
+    color: #ffd500;
+    cursor: pointer;
+}
+
+.submit-input button#btnCancelar {
+    background-color: #8c2020;
+    color: #ffffff;
+}
+
+
+/* SECCIÓN DE BÚSQUEDA Y TABLA */
+
+.table-section {
+    max-width: 950px;
+    margin: 0 auto 60px;
+    padding: 25px 20px;
+    background-color: #5e5b52;
+    border: 10px solid #ffd500;
+    border-radius: 6px;
+}
+
+.table-section h2 {
+    margin-top: 5px;
+    margin-bottom: 20px;
+    font-family: PoppinsMedium;
+    font-size: 24px;
+    text-align: center;
+    color: #ffd500;
+}
+
+.search-container {
+    margin-bottom: 20px;
+    padding: 0 10px;
+}
+
+.search-container input {
+    width: 100%;
+    padding: 10px 15px;
+    background-color: #d6d6d6;
+    border: 2px solid #ffd500;
+    border-radius: 5px;
+    font-family: PoppinsMedium;
+    font-size: 15px;
+    color: #202020;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+.main-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: PoppinsMedium;
+    color: #ffffff;
+    text-align: center;
+}
+
+.main-table th {
+    background-color: #202020;
+    color: #ffd500;
+    padding: 12px 10px;
+    border: 2px solid #ffd500;
+    font-family: RobotoBold;
+    font-size: 15px;
+}
+
+.main-table td {
+    padding: 10px;
+    border: 1px solid #ffd500;
+    background-color: #4a4841;
+    font-size: 14px;
+}
+
+/* BOTONES DE ACCIÓN EN TABLA */
+
+.btn-edit, .btn-delete {
+    padding: 6px 12px;
+    margin: 2px;
+    border: none;
+    border-radius: 4px;
+    font-family: RobotoBold;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.btn-edit {
+    background-color: #ffd500;
+    color: #202020;
+}
+
+.btn-delete {
+    background-color: #202020;
+    color: #ffffff;
+}
+
+
+/* FOOTER */
+
+.main-footer {
+    background-color: #5e5b52;
+    border-top: 10px solid #ffd500;
+    padding: 30px 40px;
+    color: #202020;
+}
+
+.footer-info {
+    text-align: center;
+}
+
+.footer-info h3 {
+    margin: 0 0 8px;
+    font-family: RobotoBold;
+    font-size: 22px;
+    color: #ffd500;
+}
+
+.footer-info p {
+    margin: 0;
+    font-family: PoppinsLight;
+    font-size: 14px;
+}
+
+.footer-contact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.footer-contact p {
+    margin: 0;
+    font-family: PoppinsLight;
+    font-size: 13px;
+    color: #ffd500;
+}
+
+.footer-copy {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #202020;
+    text-align: center;
+}
+
+.footer-copy p {
+    margin: 0;
+    font-family: PoppinsLight;
+    font-size: 12px;
+    color: #ffd500;
+}
